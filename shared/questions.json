@@ -1,0 +1,218 @@
+[
+  {
+    "id": "ice_cream",
+    "short": "Favourite ice cream",
+    "prompt": "What's your favourite ice cream flavour?",
+    "emoji": "🍦",
+    "options": [
+      { "id": "a", "label": "Chocolate", "emoji": "🍫" },
+      { "id": "b", "label": "Vanilla", "emoji": "🤍" },
+      { "id": "c", "label": "Butterscotch", "emoji": "🍯" },
+      { "id": "d", "label": "Pista", "emoji": "🌰" }
+    ]
+  },
+  {
+    "id": "season",
+    "short": "Favourite season",
+    "prompt": "What's your favourite season?",
+    "emoji": "🌤️",
+    "options": [
+      { "id": "a", "label": "Summer", "emoji": "☀️" },
+      { "id": "b", "label": "Winter", "emoji": "❄️" },
+      { "id": "c", "label": "Rainy", "emoji": "🌧️" },
+      { "id": "d", "label": "Spring", "emoji": "🌸" }
+    ]
+  },
+  {
+    "id": "weekend",
+    "short": "Ideal weekend",
+    "prompt": "What's your ideal weekend?",
+    "emoji": "🎉",
+    "options": [
+      { "id": "a", "label": "Watching movies", "emoji": "🍿" },
+      { "id": "b", "label": "Travelling", "emoji": "✈️" },
+      { "id": "c", "label": "Playing games", "emoji": "🎮" },
+      { "id": "d", "label": "Sleeping", "emoji": "😴" }
+    ]
+  },
+  {
+    "id": "food",
+    "short": "Favourite food",
+    "prompt": "What's your favourite food?",
+    "emoji": "🍽️",
+    "options": [
+      { "id": "a", "label": "Pizza", "emoji": "🍕" },
+      { "id": "b", "label": "Burger", "emoji": "🍔" },
+      { "id": "c", "label": "Biryani", "emoji": "🍛" },
+      { "id": "d", "label": "Pasta", "emoji": "🍝" }
+    ]
+  },
+  {
+    "id": "vacation",
+    "short": "Preferred vacation",
+    "prompt": "What's your preferred vacation?",
+    "emoji": "🧳",
+    "options": [
+      { "id": "a", "label": "Mountains", "emoji": "🏔️" },
+      { "id": "b", "label": "Beach", "emoji": "🏖️" },
+      { "id": "c", "label": "City", "emoji": "🌆" },
+      { "id": "d", "label": "Staying at home", "emoji": "🏠" }
+    ]
+  },
+  {
+    "id": "drink",
+    "short": "Go-to drink",
+    "prompt": "What's your go-to drink?",
+    "emoji": "🥤",
+    "options": [
+      { "id": "a", "label": "Coffee", "emoji": "☕" },
+      { "id": "b", "label": "Tea / Chai", "emoji": "🍵" },
+      { "id": "c", "label": "Cold drink", "emoji": "🥤" },
+      { "id": "d", "label": "Fresh juice", "emoji": "🧃" }
+    ]
+  },
+  {
+    "id": "time_of_day",
+    "short": "Best time of day",
+    "prompt": "Which person are you?",
+    "emoji": "⏰",
+    "options": [
+      { "id": "a", "label": "Early bird", "emoji": "🌅" },
+      { "id": "b", "label": "Afternoon napper", "emoji": "🛋️" },
+      { "id": "c", "label": "Evening wanderer", "emoji": "🌇" },
+      { "id": "d", "label": "Night owl", "emoji": "🦉" }
+    ]
+  },
+  {
+    "id": "movie_genre",
+    "short": "Favourite movie genre",
+    "prompt": "What kind of movie do you pick first?",
+    "emoji": "🎬",
+    "options": [
+      { "id": "a", "label": "Comedy", "emoji": "😂" },
+      { "id": "b", "label": "Action", "emoji": "💥" },
+      { "id": "c", "label": "Thriller", "emoji": "🕵️" },
+      { "id": "d", "label": "Sci-Fi", "emoji": "🚀" }
+    ]
+  },
+  {
+    "id": "pet",
+    "short": "Dream pet",
+    "prompt": "Pick your dream pet!",
+    "emoji": "🐾",
+    "options": [
+      { "id": "a", "label": "Dog", "emoji": "🐶" },
+      { "id": "b", "label": "Cat", "emoji": "🐱" },
+      { "id": "c", "label": "Bird", "emoji": "🦜" },
+      { "id": "d", "label": "No pets for me", "emoji": "✨" }
+    ]
+  },
+  {
+    "id": "superpower",
+    "short": "Superpower choice",
+    "prompt": "Which superpower would you pick?",
+    "emoji": "⚡",
+    "options": [
+      { "id": "a", "label": "Teleportation", "emoji": "🌀" },
+      { "id": "b", "label": "Invisibility", "emoji": "👻" },
+      { "id": "c", "label": "Time travel", "emoji": "⏳" },
+      { "id": "d", "label": "Mind reading", "emoji": "🧠" }
+    ]
+  },
+  {
+    "id": "music",
+    "short": "Music mood",
+    "prompt": "What's your favourite music vibe?",
+    "emoji": "🎧",
+    "options": [
+      { "id": "a", "label": "Pop hits", "emoji": "🎤" },
+      { "id": "b", "label": "Lo-fi / Chill", "emoji": "🌙" },
+      { "id": "c", "label": "Hip-hop / Rap", "emoji": "🔥" },
+      { "id": "d", "label": "Classic melodies", "emoji": "🎻" }
+    ]
+  },
+  {
+    "id": "texting",
+    "short": "Texting style",
+    "prompt": "How do you reply to messages?",
+    "emoji": "💬",
+    "options": [
+      { "id": "a", "label": "Instant reply", "emoji": "⚡" },
+      { "id": "b", "label": "Meme / GIF only", "emoji": "🤣" },
+      { "id": "c", "label": "Voice note fan", "emoji": "🎙️" },
+      { "id": "d", "label": "Reply in 3 days", "emoji": "🫠" }
+    ]
+  },
+  {
+    "id": "sweet_snack",
+    "short": "Sweet snack",
+    "prompt": "Pick a midnight craving!",
+    "emoji": "🌙",
+    "options": [
+      { "id": "a", "label": "Chips", "emoji": "🥔" },
+      { "id": "b", "label": "Chocolate", "emoji": "🍫" },
+      { "id": "c", "label": "Instant noodles", "emoji": "🍜" },
+      { "id": "d", "label": "Ice cream", "emoji": "🍨" }
+    ]
+  },
+  {
+    "id": "social_app",
+    "short": "Most used app",
+    "prompt": "Which app steals most of your screen time?",
+    "emoji": "📱",
+    "options": [
+      { "id": "a", "label": "Instagram", "emoji": "📸" },
+      { "id": "b", "label": "YouTube", "emoji": "▶️" },
+      { "id": "c", "label": "WhatsApp", "emoji": "💚" },
+      { "id": "d", "label": "Games / Reddit", "emoji": "🕹️" }
+    ]
+  },
+  {
+    "id": "hangout",
+    "short": "Best hangout",
+    "prompt": "Best way to hang out with friends?",
+    "emoji": "🫶",
+    "options": [
+      { "id": "a", "label": "Food hopping", "emoji": "🌮" },
+      { "id": "b", "label": "Road trip", "emoji": "🚗" },
+      { "id": "c", "label": "Movie marathon", "emoji": "📺" },
+      { "id": "d", "label": "Deep late-night talk", "emoji": "🌌" }
+    ]
+  },
+  {
+    "id": "color",
+    "short": "Favourite colour",
+    "prompt": "Pick your signature colour vibe!",
+    "emoji": "🎨",
+    "options": [
+      { "id": "a", "label": "Black", "emoji": "🖤" },
+      { "id": "b", "label": "Blue", "emoji": "💙" },
+      { "id": "c", "label": "Purple", "emoji": "💜" },
+      { "id": "d", "label": "Red", "emoji": "❤️" }
+    ]
+  },
+  {
+    "id": "spending",
+    "short": "Sudden ₹10,000",
+    "prompt": "You suddenly win free cash. First move?",
+    "emoji": "💸",
+    "options": [
+      { "id": "a", "label": "Buy gadgets", "emoji": "🎧" },
+      { "id": "b", "label": "Order great food", "emoji": "🍱" },
+      { "id": "c", "label": "Book a trip", "emoji": "🗺️" },
+      { "id": "d", "label": "Save it all", "emoji": "🏦" }
+    ]
+  },
+  {
+    "id": "mood_lifter",
+    "short": "Instant mood lifter",
+    "prompt": "What cheers you up instantly?",
+    "emoji": "🌈",
+    "options": [
+      { "id": "a", "label": "Good music", "emoji": "🎶" },
+      { "id": "b", "label": "Talking to a friend", "emoji": "📞" },
+      { "id": "c", "label": "Tasty meal", "emoji": "🤤" },
+      { "id": "d", "label": "Long nap", "emoji": "🛌" }
+    ]
+  }
+]

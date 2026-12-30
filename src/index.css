@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Fredoka", "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.bg-playful-light {
+  background-image:
+    radial-gradient(at 10% 12%, rgba(232, 121, 249, 0.22) 0px, transparent 48%),
+    radial-gradient(at 92% 10%, rgba(56, 189, 248, 0.22) 0px, transparent 46%),
+    radial-gradient(at 50% 95%, rgba(251, 191, 36, 0.16) 0px, transparent 52%);
+}
+
+.dark .bg-playful-light {
+  background-image:
+    radial-gradient(at 10% 12%, rgba(192, 38, 211, 0.20) 0px, transparent 46%),
+    radial-gradient(at 92% 10%, rgba(14, 165, 233, 0.18) 0px, transparent 46%),
+    radial-gradient(at 50% 95%, rgba(99, 102, 241, 0.18) 0px, transparent 55%);
+}
+
+@keyframes float-slow {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-10px) rotate(4deg); }
+}
+
+@keyframes slide-up-fade {
+  from { opacity: 0; transform: translateY(18px) scale(0.985); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes slide-in-right {
+  from { opacity: 0; transform: translateX(28px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes slide-in-left {
+  from { opacity: 0; transform: translateX(-28px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes pop-in {
+  0% { opacity: 0; transform: scale(0.86); }
+  70% { transform: scale(1.03); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+.animate-float-slow {
+  animation: float-slow 5s ease-in-out infinite;
+}
+
+.animate-slide-up {
+  animation: slide-up-fade 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-slide-next {
+  animation: slide-in-right 0.3s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-slide-prev {
+  animation: slide-in-left 0.3s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-pop-in {
+  animation: pop-in 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
